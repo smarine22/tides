@@ -53,16 +53,17 @@
   #slider { flex: 1; accent-color: var(--blue); height: 32px; }
 
   main { flex: 0 0.001 auto; min-height: 0; overflow-y: auto; padding: 4px 12px calc(env(safe-area-inset-bottom) + 12px); }
-  #dayTitle { font-weight: 700; margin: 8px 0 2px; font-size: 17px; }
+  #dayTitle { font-weight: 700; margin: 6px 0 1px; font-size: 14px; }
   table { width: 100%; border-collapse: collapse; }
-  th { text-align: left; font-weight: 500; color: var(--sub); font-size: 14px; padding: 6px 4px 4px; }
-  td { padding: 8px 4px; font-size: 21px; font-variant-numeric: tabular-nums; vertical-align: baseline; }
+  th { text-align: left; font-weight: 500; color: var(--sub); font-size: 12px; padding: 4px 4px 2px; }
+  td { padding: 5px 4px; font-size: 14px; font-variant-numeric: tabular-nums; vertical-align: baseline; }
   td.kind { width: 22%; }
   td.kind.high { color: var(--blue-d); }
-  td small { font-size: 13px; color: var(--sub); margin-left: 4px; white-space: nowrap; }
+  td { white-space: nowrap; }
+  td small { font-size: 11px; color: var(--sub); margin-left: 4px; white-space: nowrap; }
   tr.now td { background: #F1F4F6; }
   tr.now td:first-child { border-radius: 8px 0 0 8px; } tr.now td:last-child { border-radius: 0 8px 8px 0; }
-  .note { font-size: 13px; color: var(--sub); margin: 10px 2px 4px; }
+  .note { font-size: 11px; color: var(--sub); margin: 7px 2px 3px; }
   .note.warn { color: var(--red); }
 
   .sheet { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; z-index: 10; }
@@ -128,8 +129,8 @@
     #weekbar { padding-top: 6px; }
     .tab { padding: 4px 0 5px; }
     #dayTitle { margin-top: 5px; }
-    td { padding: 5px 4px; }
-    .note { margin-top: 6px; }
+    td { padding: 3px 4px; }
+    .note { margin-top: 4px; }
     main { padding-bottom: calc(env(safe-area-inset-bottom) + 6px); }
   }
   /* Landscape (phone turned sideways, tablets, PCs): like the 5" display - tide table on the left, graph on the right */
@@ -154,8 +155,8 @@
     #sliderRow { grid-area: slider; padding-bottom: calc(env(safe-area-inset-bottom) + 2px); border-bottom: 0; }
     #slider { height: 28px; }
     main { grid-area: main; border-right: 1px solid var(--line); padding: 2px 12px calc(env(safe-area-inset-bottom) + 8px); }
-    #dayTitle { margin-top: 6px; font-size: 16px; }
-    td { padding: 5px 4px; font-size: 19px; }
+    #dayTitle { margin-top: 5px; font-size: 14px; }
+    td { padding: 3px 4px; font-size: 14px; }
     .note { margin-top: 6px; }
     .panel { max-height: 94%; }
     #placeList { grid-template-columns: repeat(4, 1fr); }

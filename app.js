@@ -10,7 +10,7 @@ window.startTideApp = function () {
   const pad2 = (n) => String(n).padStart(2, "0");
   const nowUtc = () => Math.floor(Date.now() / 1000);
   // Filled in by tools/build.py; "dev" when the app/ folder is served directly.
-  const APP_VERSION = "1.07", APP_BUILT = "2027-01-01";
+  const APP_VERSION = "1.08", APP_BUILT = "2027-01-01";
   const ukDate = (iso) => String(iso).split("-").reverse().join("-");   // 2026-11-21 -> 21-11-2026
 
   // ---------------------------------------------------------------- place
