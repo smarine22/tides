@@ -61,7 +61,7 @@
   function addDays(y, m, d, n) { const c = civilFromDays(daysFromCivil(y, m, d) + n); return [c.y, c.m, c.d]; }
 
   const UK = { DAY_SHORT, DAY_LONG, MONTH_SHORT, MONTH_LONG, daysFromCivil, civilFromDays, weekday, daysInMonth,
-               fromUtcFields, isBst, toLocal, localMidnight, addDays, zoneName: (bst) => (bst ? "BST" : "GMT") };
+               fromUtcFields, isBst, toLocal, localMidnight, addDays, split, zoneName: (bst) => (bst ? "BST" : "GMT") };
 
   // ---------------------------------------------------------------------------
   // Tide engine (method identical to tide_engine.cpp)
